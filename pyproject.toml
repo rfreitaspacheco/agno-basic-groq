@@ -5,8 +5,17 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "agn>=0.4.0",
     "agno==2.0",
+    "chromadb>=1.4.1",
+    "ddgs>=9.10.0",
+    "dotenv>=0.9.9",
+    "fastapi>=0.128.0",
+    "mcp>=1.26.0",
+    "openai>=2.16.0",
+    "pypdf>=6.6.2",
     "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.46",
     "tavily-python>=0.7.21",
     "yfinance>=1.1.0",
 ]
